@@ -333,7 +333,9 @@ list.Parent = changelog
 --==================================================
 
 local changes = {
-    "Fixed Auto Farm Level",
+    "Fixed auto farm",
+    "Supports all Roblox language",
+    "Auto Farm and other features are now working across all supported languages",
     "Change Loader",
 }
 
