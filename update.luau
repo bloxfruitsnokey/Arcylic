@@ -11,7 +11,7 @@ local player = Players.LocalPlayer
 local ACCENT = Color3.fromRGB(145, 155, 55)
 local COPIED_COLOR = Color3.fromRGB(225, 135, 45)
 
-local SCRIPT_LINK = "https://discord.gg/SE3Fg6nfWD"
+local SCRIPT_LINK = "https://discord.gg/QjK4QJbmjx"
 
 local FRAME_WIDTH = 380
 local FRAME_HEIGHT = 400
@@ -260,7 +260,7 @@ buttonStroke.Parent = button
 local buttonText = Instance.new("TextLabel")
 buttonText.Size = UDim2.fromScale(1, 1)
 buttonText.BackgroundTransparency = 1
-buttonText.Text = "COPY LINK SCRIPT"
+buttonText.Text = "COPY DISCORD LINK"
 buttonText.TextColor3 = Color3.fromRGB(255, 255, 255)
 buttonText.TextSize = 13
 buttonText.TextXAlignment = Enum.TextXAlignment.Center
@@ -364,7 +364,7 @@ local info = Instance.new("TextLabel")
 info.Size = UDim2.new(1, -40, 0, 20)
 info.Position = UDim2.new(0, 20, 1, -25)
 info.BackgroundTransparency = 1
-info.Text = "Latest version available at scriptpastebin.com."
+info.Text = "Join our Discord server for the latest updates."
 info.TextColor3 = Color3.fromRGB(135, 135, 145)
 info.TextSize = 10
 info.Font = Enum.Font.Gotham
@@ -457,7 +457,7 @@ button.MouseButton1Click:Connect(function()
 
         task.delay(1.5, function()
             if gui.Parent then
-                buttonText.Text = "COPY LINK SCRIPT"
+                buttonText.Text = "COPY DISCORD LINK"
                 buttonText.TextColor3 = Color3.fromRGB(255, 255, 255)
             end
         end)
@@ -497,7 +497,7 @@ button.MouseButton1Click:Connect(function()
         end
 
         isCopied = false
-        buttonText.Text = "COPY LINK SCRIPT"
+        buttonText.Text = "COPY DISCORD LINK"
 
         TweenService:Create(button, TweenInfo.new(0.2), {
             BackgroundColor3 = ACCENT
