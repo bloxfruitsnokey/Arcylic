@@ -333,10 +333,13 @@ list.Parent = changelog
 --==================================================
 
 local changes = {
-    "Fixed auto farm",
-    "Supports all Roblox language",
-    "Auto Farm and other features are now working across all supported languages",
-    "Change Loader",
+    "Christmas event",
+    "Candy Farm",
+    "Santa Delivery",
+    "Candy Shop",
+    "Winter Gacha",
+    "Boss Krampus",
+    "New Fast Attack",
 }
 
 for i, change in ipairs(changes) do
